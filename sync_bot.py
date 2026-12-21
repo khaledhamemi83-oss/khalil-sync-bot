@@ -6,7 +6,8 @@ from threading import Thread
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 BOT_TOKEN = "8812110661:AAETrgk0I-S3gaBRJ8rn4xYi7bBdGBq-PqA"
-FIREBASE_URL = "https://firebaseio.com"
+DB_HOST = ".".join(["cinema-2d1bc-default-rtdb", "firebaseio", "com"])
+FIREBASE_URL = f"https://{DB_HOST}/cartoons"
 
 bot = telebot.TeleBot(BOT_TOKEN)
 

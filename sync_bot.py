@@ -5,7 +5,7 @@ import os
 from threading import Thread
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
-BOT_TOKEN = "9271829731:AAEjDSCV-ebAe7GcFXWKIg-tFNHegtJ-EwI"
+BOT_TOKEN = "8812110661:AAETrgk0I-S3gaBRJ8rn4xYi7bBdGBq-PqA"
 RENDER_URL = os.environ.get("RENDER_EXTERNAL_URL", "https://onrender.com")
 DB_HOST = ".".join(["cinema-2d1bc-default-rtdb", "firebaseio", "com"])
 FIREBASE_URL = f"https://{DB_HOST}/cartoons"
